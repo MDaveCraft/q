@@ -31,4 +31,4 @@ A **thread-safe** wrapper around `PriorityQueue` using `sync.RWMutex`.
 ## 🧱 Installation
 
 ```bash
-go get github.com/yourusername/q
+go get github.com/mdavecraft/q
